@@ -1,0 +1,11 @@
+# Name|URL   - MP3 streams only (http or https), up to 32 stations.
+# .pls / .m3u playlist URLs and HTTP redirects are followed automatically.
+SomaFM Groove Salad|http://ice1.somafm.com/groovesalad-128-mp3
+SomaFM Drone Zone|http://ice1.somafm.com/dronezone-128-mp3
+SomaFM Secret Agent|http://ice1.somafm.com/secretagent-128-mp3
+SomaFM Indie Pop Rocks|http://ice1.somafm.com/indiepop-128-mp3
+Radio Paradise|http://stream.radioparadise.com/mp3-128
+KEXP Seattle|http://live-mp3-128.kexp.org/kexp128.mp3
+Radio Swiss Jazz|http://stream.srg-ssr.ch/m/rsj/mp3_128
+Radio Swiss Classic|http://stream.srg-ssr.ch/m/rsc_de/mp3_128
+Laksara (HLS, needs ESP32)|https://5a1178b42cc03.streamlock.net/laksara/laksara/playlist.m3u8

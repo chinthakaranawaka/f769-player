@@ -1,0 +1,16 @@
+# build output
+build/
+*.o
+*.map
+# third-party code, downloaded by fetch_deps.ps1 / fetch_deps.sh
+deps/
+# host test output and generated test streams
+host/out/
+# prebuilt firmware goes on the GitHub Releases page instead
+firmware/
+# editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
